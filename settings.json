@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "surajbot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
+    "ip": "Pikachu-d4Sn.aternos.me:53807",
+    "port": 53807,
     "version": "1.21.1"
   },
   "position": {
